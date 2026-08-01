@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+transformers==4.40.1
+torch --index-url https://download.pytorch.org/whl/cpu
+numpy<2
